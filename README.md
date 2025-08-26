@@ -105,7 +105,7 @@ kubectl get secrets --all-namespaces
 
 ---
 
-## 🛡 Настройка защиты
+##  Настройка защиты
 
 ### Установка Falco
 ```bash
